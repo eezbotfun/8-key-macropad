@@ -16,3 +16,5 @@
 ### 3. No Software Or Web Interface Required — Just Edit The Files On The Device's USB Drive
    Write the script then put it under device's scripts folder, that 's all. Refer to [Script Quick Start](https://github.com/eezbotfun/8-key-macropad/blob/main/user-manual/EezBotFun%20Script%20Quick%20Start.pdf) .
    You can also customise the icon. Refer to [how to cutomize icons](https://www.eezbotfun.com/en/wiki/8-key-macro-pad-icon-customize) 
+
+   *Note*: After completing the configuration, you can disable the device's USB drive. This is recommended because USB storage devices are not allowed in many workplace environments. Refer to [How to Disable USB Drive Mode](https://www.eezbotfun.com/en/wiki/disable-the-device-s-usb-flash-drive-functionality)
