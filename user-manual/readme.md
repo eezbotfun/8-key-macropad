@@ -2,7 +2,7 @@
 
 ### There are 3 ways to configure the macropad:
 
-### 1. Using Close Source EezBotFun Config APP
+### 1. Using Close Source EezBotFun Config APP (Recommended)
    Configuration through the dedicated application is the easiest and recommended method. However, the configuration software is closed-source. 
    <img width="1816" height="1162" alt="Drag To Assign Key Function" src="https://github.com/user-attachments/assets/cf0e62b9-8c20-4397-918c-d34541af8e0d" />
    The dedicated configuration application is available for both Windows and macOS.
